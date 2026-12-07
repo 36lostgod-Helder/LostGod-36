@@ -30,7 +30,7 @@ body {
   font-family: var(--fonte);
   color: var(--texto);
   line-height: 1.6;
-  background-image: linear-gradient(#0b1f38c9, #011929), url("./IMAGENS/backgroundPrincipal.png ");
+  background-image: linear-gradient(#0b1f38c9, #011929), url("./IMAGENS/backgroundPrincipal.png");
   background-size: cover;
   background-position: center;
   background-attachment: fixed;
