@@ -1,0 +1,300 @@
+*{
+    box-sizing: border-box;
+    padding: 0px;
+    margin: 0px;
+    border: 0px;
+}
+:root{
+    --black-header: #111;
+    --blue-header: rgb(0, 117, 121);
+    --salmao: rgb(255, 72, 0);
+}
+header{
+    background: linear-gradient(to left, rgb(10, 10, 10), rgb(10, 10, 10));
+    font-family: "Noto Sans", sans-serif;
+}
+.emails{
+    height: 2rem;
+    display: flex;
+    justify-content: space-around;
+    color: white;
+    background-color: var(--blue-header);
+}
+.emails p{
+    display: flex;
+    align-items: center;
+    text-shadow: 1px 1px 2px black;
+}
+.header-navegacao{
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.logo-principal{
+        display: flex;
+        align-items: center;
+}
+.logo-principal img{
+    width: 100px;
+}
+h2 a{
+    color: white;
+    text-decoration: none;
+    span{
+        color: var(--salmao);
+    }
+}
+nav ul{
+    display: flex;
+    li{
+        
+        list-style: none;
+        a{
+            border-radius: 10px;
+            padding: 0px 15px ;
+            text-decoration: none;
+            color: white;
+        }
+    }
+}
+
+.bts-socialmidia a img{
+    width: 30px;
+    margin: 3px;
+    background-color: var(--salmao);
+    border-radius: 10px;
+}
+
+body{
+    font-family: "Noto Sans", sans-serif;  
+    position: relative;
+    z-index: 1;
+    background-color: #929292;
+}
+main{
+    background-color: #3d3d3d;
+    position: relative;
+    z-index: 2;
+    height: 400px;
+    display: flex;
+    align-content: center;
+    justify-content: center;
+}
+.aside{
+    color: white;
+    font-size: 15px;
+    padding-top: 60px;
+    width: 300px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    P{
+        color: rgb(187, 187, 187);
+    }
+}
+.bts-aside{
+    padding-top: 15px;
+    display: flex;
+}
+
+.h5cuzinho{
+    border-left: solid 2px var(--salmao);
+    padding-left: 10px;
+}
+#h5cuzinho{
+    padding: 5px;
+    border: solid 2px var(--salmao);
+    border-radius: 5px;
+    background-color: #181818;
+    text-align: center;
+    margin-top: 5px;
+}
+
+button{
+    
+    padding: 5px;
+    margin: 5px;
+    background-color: var(--salmao);
+    border: none;
+    border-radius: 5px;
+    a{
+          font-family: "Noto Sans", sans-serif; 
+        color:#ffffff;
+        text-decoration: none;
+    }
+}
+article{
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    img{
+        width: 500px;
+        filter: drop-shadow(0px 7px 10px rgba(0, 0, 0, 0.726));
+    }
+}   
+.bts-socialmidia a img:hover{
+    width: 40px;
+    background-color: var(--blue-header);
+    box-shadow: 1px 1px 10px var(--blue-header);
+    transition: 0.3s;
+}
+ul li a:hover{
+    font-size: 20px;
+    border-bottom: solid 3px var(--blue-header);
+    text-shadow: 1px 1px 30px var(--blue-header);
+}
+.section-dois{
+    background-color: var(--black-header);
+    height: 50vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.ajeitandoCardapio{
+    padding-top: 25px;
+    display: flex;
+    gap: 20px;
+    margin: 20px;
+}
+.sushi3{
+    border-radius: 10px;
+    padding: 30px;  
+    color: white;
+    height: 400px;
+    width: 400px;
+    background-color: rgba(0, 0, 0, 0.74);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    h5{
+        color: var(--salmao);
+        font-size: 20px;
+    }
+    img{
+        width: 200px;
+        margin: 20px;
+        border-radius: 10px;
+    }
+}
+
+.calendarioSemanal{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #111;
+    color: white;
+    padding: 20px;
+    h4{
+        background: linear-gradient(45deg, orange, red);
+        background-clip: text;
+        color: transparent;
+        text-shadow: 0px 0px 5px rgb(255, 0, 0);
+        font-size: 30px;
+    }
+}
+
+#delivery{
+    text-shadow: 0px 0px 5px black;
+    h4{color: white;  text-shadow: 0px 0px 5px black;}
+    background-color: transparent;
+    color: white;
+}
+
+footer{
+    background-color: var(--blue-header) ;
+    color: white;
+    height: 5vh;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+@media (max-width: 1250px){
+    .section-dois{
+        height: 160vh;
+    }
+    .ajeitandoCardapio{
+        display: inline;
+        
+    }
+    .sushi3{
+        margin-bottom: 20px;
+        width: 100%;
+    }
+}
+
+@media (max-width: 850px){
+    nav{
+        display: none;
+    }
+    article{
+        img{
+            width: 100%;
+        }
+    }
+    aside{
+        width: 100%;
+        padding: 15px;
+    }
+    footer{
+        font-size: 10px;
+    }
+}
+@media (max-width: 650px){
+    .emails{
+        font-size: 10px;
+    }
+    .logo-principal{
+        img{
+            width: 50px;
+        }
+    }
+    main{
+        height: 90vh;
+        display: flex;
+        flex-direction: column;
+    }
+    nav{
+        display: none;
+    }
+    aside {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        img {
+            width: 100%;
+        }
+    }
+}
+@media (max-width: 350px){
+    .section-dois{
+        height: 170vh;
+        border: none;
+        padding: none;
+        .ajeitandoCardapio{
+            padding-top: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            font-size: 10px;
+            .sushi3{            
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                text-align: center;
+                padding: 0px;
+                p{
+                    text-align: center;
+                    height: 90%;
+                    padding: 20px;
+                }
+            }
+        }
+    }
+    footer{
+        font-size: 10px;
+    }
+}
