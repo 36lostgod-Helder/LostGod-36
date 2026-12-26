@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<!-- G E R A D O R  D E  Q R - C O D E -->
+<body>
+     <div class="janelaOne">
+        <header class="topo">
+            <div class="organizandoLogoPrincipal">
+                <h1 id="cuboGirando">⧉ </h1>
+                <a href="#topao" class="logo"
+                    title="''Não há prêmio para a perfeição, apenas um fim para a busca. O tempo não espera por ninguém, Jayce. - Viktor''">
+                    <h1 id="h1Logo"><span id="spanOne">LostGod 36</span><span class="spanDois"> ▫ ▪ ▫ </span></h1>
+                </a>
+            </div>
+            <h1>FERRAMENTAS</h1>
+        </header>
+        <marquee>
+        <h5 class="fraseMotivacional">⧉ "Nossa maior fraqueza está em desistir. O caminho mais certo de vencer é tentar mais uma vez." — Thomas Edison ▫ ▪ ▫ <h5>
+        </marquee>
+        <section class="hero">
+        <h2>Gerador de QR CODE</h2>
+        <p>Cole o link no qual deseja transformar:</p>
+        <!--  Type para receber LINKS usamos o 'URL'-->
+        <input class="link" type="url" placeholder="Digite seu link aqui">
+        <button id="btn-geradorQRCode">G E R A R</button>
+        <div class="ajustandoQRCODE">
+            <h3 id="oQRCodeEstaFuncionaodo">Seu QR Code aparecerá logo abaixo</h3>
+            <div class="oQRCodeGerado"></div><!--Aqui exibi o QR CODE!-->
+            <p>O QR Code (Quick Response Code, ou Código de Resposta Rápida) é um tipo de código de barras bidimensional que pode ser escaneado rapidamente usando a câmera de um celular ou leitor específico.</p>
+        </div>
+        <script src="script.js"></script>
+        <!-- Para tornar POSSÍVEL gerar QR CODEs, vamos usar a bibliotéca 'QRCode.js' logo abaixo:-->
+        </section> 
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
