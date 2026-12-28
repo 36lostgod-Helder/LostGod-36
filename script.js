@@ -10,7 +10,7 @@ btnMenu.addEventListener("click",
 // ▫ ▪ ▫ TELA DE CARREGAMENTO ▫ ▪ ▫ 
 const carregando = document.querySelector(".loading");
 
-window.addEventListener("load", function(){setTimeout(function(){carregando.classList.add("escondendoLoading")}, 1000)});
+window.addEventListener("load", function(){setTimeout(function(){carregando.classList.add("escondendoLoading")}, 2000)});
 
 ferramentasSidBar.addEventListener("click", function(){
     carregando.classList.remove("escondendoLoading");
