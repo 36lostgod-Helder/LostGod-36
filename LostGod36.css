@@ -32,6 +32,53 @@ a:focus-visible { outline: 2px solid var(--ciano); outline-offset: 3px; }
   --fonte: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
 }
 
+/* === TELA DE CARREGAMENTO LOADING! === */
+
+.loading{
+  position: fixed;
+  display: flex;
+  inset: 0;
+  background-color: red;
+  z-index: 999;
+  justify-content: center;
+  align-items: center;
+  background-image: linear-gradient(#051222e1, #000d16), url("./IMAGENS/backgroundPrincipal.png");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.spinnerLoading{
+  width: 36px;
+  height: 36px;
+  background-color: #05122200;
+  border-radius: 50%;
+  border: solid 3px #001727;
+  border-top: solid 3px var(--var-verde);
+  box-shadow: 0px 0px 15px var(--var-cyanoEscuro2);
+  animation: 1s infinite linear girandoSpiner;
+  position: absolute;
+  box-shadow: 0px -5px 10px #00ff8054;
+  display: flex;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+  color: var(--var-verde);
+  text-shadow: 0px 0px 8px var(--var-cyano);
+}
+.escondendoLoading{
+  display: none;
+}
+
+@keyframes girandoSpiner{
+  from{
+    transform: rotate(0deg);
+  }
+  to{
+    transform: rotate(360deg);
+  }
+}
+/* ==================================== */
 body {
   min-height: 100vh;
   padding: 2rem 1rem;
