@@ -62,13 +62,14 @@ body {
 .topo {
   border-bottom: solid 1px var(--corParaBordas);
   display: flex;
-  align-items: center;
   justify-content: space-between;
-  padding: 1.5rem 3rem;
+  align-items: center;
+  padding: 1.5rem 2rem;
   background: linear-gradient(70deg, var(--var-cyanoEscuro),#008d3613);
     .organizandoLogoPrincipal{
         display: flex;
         flex-direction: row;
+        align-items: center;
     }
     #cuboGirando{
         color: #00fd54;
@@ -148,6 +149,7 @@ marquee{
     flex-direction: column;
     justify-content: center;
     align-items: center;
+    gap: 10px;
     p{
         color: var(--var-borda);
     }
@@ -210,6 +212,58 @@ marquee{
   100%{
     box-shadow: 0px 0px 15px px #0a967118;
   }
+}
+
+.orientacaoQRCODE{
+  width: 80%;
+  background-color: var(--var-cyanoEscuro2);
+  border: 1px solid var(--var-borda);
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0px 5px 10px var(--boxshadow);
+   h4{
+      height: 40px;
+      background-color: var(--var-borda);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 10px;
+  }  
+  p{
+    color: var(--corBaseLaranja);
+    font-weight: 600;
+    padding: 10px;
+  }
+  i{
+    padding: 10px;
+  }
+}
+
+.btn-contorno{
+  width: 40px;
+  height: 40px;
+  border: 1px solid var(--var-bordaprincipal);
+  padding: 10px;
+  margin-right: 20px;
+  border-radius: 20%;
+  background-color: #00c080;
+  color: var(--fundo-2);
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  strong{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+  }
+}
+.btn:hover {
+  transition: 0.4s;
+  transform: translateY(-2px); 
+  background-color: rgb(0, 255, 170);
+  box-shadow: 0px 0px 10px var(--corBaseCiano);
+  text-shadow: 0px 3px 3px #00243471;
 }
 /* === PARA CELULARES === */
 
